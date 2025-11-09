@@ -1,7 +1,7 @@
 # Credit Approval Prediction Using Logistic Regression
 
 **Course:** Week 2 – CST 600  
-**Student:** [Your Name]  
+**Student:** Sahithi Amaranayini 
 **Toolchain:** Python (VS Code + GitHub + scikit-learn)
 
 ---
@@ -99,3 +99,4 @@ The workflow follows the complete data-science lifecycle: **data preparation**, 
    git clone https://github.com/yourusername/credit_logistic.git
    cd credit_logistic
    ```
+
